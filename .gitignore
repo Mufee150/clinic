@@ -1,0 +1,28 @@
+# ==============================================
+# Clinic Appointment Management System
+# Root .gitignore
+# ==============================================
+
+# Node dependencies — never commit these
+node_modules/
+**/node_modules/
+
+# Environment files — contain passwords/secrets
+.env
+**/.env
+
+# Build output
+dist/
+build/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# Vite cache
+.vite/
+**/.vite/

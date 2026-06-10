@@ -1,0 +1,5 @@
+# Tell Git to IGNORE these files/folders
+# Anything listed here will NOT be tracked or pushed to GitHub
+
+node_modules/    # Huge folder of installed packages — never commit this
+.env             # Contains passwords — NEVER commit this
